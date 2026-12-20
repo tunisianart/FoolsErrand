@@ -108,3 +108,20 @@ fetch("cards.json")
     status.textContent = "Couldn't load cards.json. Run this through a web server (see README) rather than opening the file directly.";
   });
 drawBtn.disabled = true;
+
+// Alternate the epigraph on each visit. Add more lines to the list and they will rotate too.
+const EPIGRAPHS = [
+  "Will the strands binding your fate, interwoven with others, fray?",
+  "What threads bind your fate to others'?",
+];
+(function () {
+  let i;
+  try {
+    const last = parseInt(localStorage.getItem("epigraphIndex"), 10);
+    i = Number.isNaN(last) ? Math.floor(Math.random() * EPIGRAPHS.length) : (last + 1) % EPIGRAPHS.length;
+    localStorage.setItem("epigraphIndex", i);
+  } catch (e) {
+    i = Math.floor(Math.random() * EPIGRAPHS.length); // storage blocked: pick at random
+  }
+  document.getElementById("epigraph-line").textContent = EPIGRAPHS[i];
+})();
