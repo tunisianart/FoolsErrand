@@ -1,0 +1,760 @@
+[
+  {
+    "id": "major-00",
+    "name": "The Fool",
+    "arcana": "major",
+    "number": 0,
+    "upright": "A fresh start, curiosity, a leap of faith",
+    "reversed": "Recklessness, hesitation, ignoring the risks",
+    "image": null
+  },
+  {
+    "id": "major-01",
+    "name": "The Magician",
+    "arcana": "major",
+    "number": 1,
+    "upright": "Skill, focus, turning ideas into action",
+    "reversed": "Scattered effort, manipulation, untapped potential",
+    "image": null
+  },
+  {
+    "id": "major-02",
+    "name": "The High Priestess",
+    "arcana": "major",
+    "number": 2,
+    "upright": "Intuition, mystery, listening inward",
+    "reversed": "Secrets, ignoring your gut, surface-level thinking",
+    "image": null
+  },
+  {
+    "id": "major-03",
+    "name": "The Empress",
+    "arcana": "major",
+    "number": 3,
+    "upright": "Nurture, abundance, creativity, comfort",
+    "reversed": "Smothering, creative block, neglecting yourself",
+    "image": null
+  },
+  {
+    "id": "major-04",
+    "name": "The Emperor",
+    "arcana": "major",
+    "number": 4,
+    "upright": "Structure, authority, stability, discipline",
+    "reversed": "Rigidity, control issues, lack of boundaries",
+    "image": null
+  },
+  {
+    "id": "major-05",
+    "name": "The Hierophant",
+    "arcana": "major",
+    "number": 5,
+    "upright": "Tradition, shared values, learning from a mentor",
+    "reversed": "Rebellion, dogma, breaking from convention",
+    "image": null
+  },
+  {
+    "id": "major-06",
+    "name": "The Lovers",
+    "arcana": "major",
+    "number": 6,
+    "upright": "Connection, alignment, an important choice",
+    "reversed": "Misalignment, indecision, imbalance in a bond",
+    "image": null
+  },
+  {
+    "id": "major-07",
+    "name": "The Chariot",
+    "arcana": "major",
+    "number": 7,
+    "upright": "Determination, momentum, willpower",
+    "reversed": "Lack of direction, aggression, losing control",
+    "image": null
+  },
+  {
+    "id": "major-08",
+    "name": "Strength",
+    "arcana": "major",
+    "number": 8,
+    "upright": "Courage, patience, quiet confidence",
+    "reversed": "Self-doubt, raw impulse, depleted energy",
+    "image": null
+  },
+  {
+    "id": "major-09",
+    "name": "The Hermit",
+    "arcana": "major",
+    "number": 9,
+    "upright": "Solitude, reflection, seeking your own answers",
+    "reversed": "Isolation, withdrawal, avoiding insight",
+    "image": null
+  },
+  {
+    "id": "major-10",
+    "name": "Wheel of Fortune",
+    "arcana": "major",
+    "number": 10,
+    "upright": "Cycles, change, luck turning",
+    "reversed": "Resisting change, setbacks, bad timing",
+    "image": null
+  },
+  {
+    "id": "major-11",
+    "name": "Justice",
+    "arcana": "major",
+    "number": 11,
+    "upright": "Fairness, truth, accountability",
+    "reversed": "Unfairness, dishonesty, avoiding consequences",
+    "image": null
+  },
+  {
+    "id": "major-12",
+    "name": "The Hanged Man",
+    "arcana": "major",
+    "number": 12,
+    "upright": "Pause, surrender, a new perspective",
+    "reversed": "Stalling, pointless sacrifice, resistance",
+    "image": null
+  },
+  {
+    "id": "major-13",
+    "name": "Death",
+    "arcana": "major",
+    "number": 13,
+    "upright": "Endings, transformation, clearing the way",
+    "reversed": "Clinging to the past, fear of change, stagnation",
+    "image": null
+  },
+  {
+    "id": "major-14",
+    "name": "Temperance",
+    "arcana": "major",
+    "number": 14,
+    "upright": "Balance, moderation, patience, blending",
+    "reversed": "Excess, imbalance, impatience",
+    "image": null
+  },
+  {
+    "id": "major-15",
+    "name": "The Devil",
+    "arcana": "major",
+    "number": 15,
+    "upright": "Attachment, temptation, feeling stuck",
+    "reversed": "Release, reclaiming power, breaking free",
+    "image": null
+  },
+  {
+    "id": "major-16",
+    "name": "The Tower",
+    "arcana": "major",
+    "number": 16,
+    "upright": "Sudden upheaval, revelation, false structures falling",
+    "reversed": "Averting disaster, fear of change, slow collapse",
+    "image": null
+  },
+  {
+    "id": "major-17",
+    "name": "The Star",
+    "arcana": "major",
+    "number": 17,
+    "upright": "Hope, healing, renewed faith",
+    "reversed": "Discouragement, disconnection, lost inspiration",
+    "image": null
+  },
+  {
+    "id": "major-18",
+    "name": "The Moon",
+    "arcana": "major",
+    "number": 18,
+    "upright": "Illusion, dreams, uncertainty, the subconscious",
+    "reversed": "Clarity returning, confusion lifting, repressed fears",
+    "image": null
+  },
+  {
+    "id": "major-19",
+    "name": "The Sun",
+    "arcana": "major",
+    "number": 19,
+    "upright": "Joy, vitality, success, clarity",
+    "reversed": "Temporary gloom, dimmed optimism, overexposure",
+    "image": null
+  },
+  {
+    "id": "major-20",
+    "name": "Judgement",
+    "arcana": "major",
+    "number": 20,
+    "upright": "Reckoning, awakening, answering a calling",
+    "reversed": "Self-doubt, avoiding the call, harsh self-judgment",
+    "image": null
+  },
+  {
+    "id": "major-21",
+    "name": "The World",
+    "arcana": "major",
+    "number": 21,
+    "upright": "Completion, wholeness, achievement",
+    "reversed": "Loose ends, delay, a goal not yet closed",
+    "image": null
+  },
+  {
+    "id": "wands-01",
+    "name": "Ace of Wands",
+    "arcana": "minor",
+    "suit": "Wands",
+    "number": 1,
+    "upright": "A new beginning, in the realm of energy, ambition and creative drive",
+    "reversed": "A missed or blocked start, in the realm of energy, ambition and creative drive",
+    "image": null
+  },
+  {
+    "id": "wands-02",
+    "name": "Two of Wands",
+    "arcana": "minor",
+    "suit": "Wands",
+    "number": 2,
+    "upright": "Balance, choices, partnership, in the realm of energy, ambition and creative drive",
+    "reversed": "Imbalance, indecision, in the realm of energy, ambition and creative drive",
+    "image": null
+  },
+  {
+    "id": "wands-03",
+    "name": "Three of Wands",
+    "arcana": "minor",
+    "suit": "Wands",
+    "number": 3,
+    "upright": "Growth, collaboration, early results, in the realm of energy, ambition and creative drive",
+    "reversed": "Friction, delays, working alone, in the realm of energy, ambition and creative drive",
+    "image": null
+  },
+  {
+    "id": "wands-04",
+    "name": "Four of Wands",
+    "arcana": "minor",
+    "suit": "Wands",
+    "number": 4,
+    "upright": "Stability, rest, consolidation, in the realm of energy, ambition and creative drive",
+    "reversed": "Stagnation, restlessness, in the realm of energy, ambition and creative drive",
+    "image": null
+  },
+  {
+    "id": "wands-05",
+    "name": "Five of Wands",
+    "arcana": "minor",
+    "suit": "Wands",
+    "number": 5,
+    "upright": "Conflict, loss, challenge, in the realm of energy, ambition and creative drive",
+    "reversed": "Recovery, easing tension, in the realm of energy, ambition and creative drive",
+    "image": null
+  },
+  {
+    "id": "wands-06",
+    "name": "Six of Wands",
+    "arcana": "minor",
+    "suit": "Wands",
+    "number": 6,
+    "upright": "Harmony, progress, giving and receiving, in the realm of energy, ambition and creative drive",
+    "reversed": "Unfinished business, lopsided exchange, in the realm of energy, ambition and creative drive",
+    "image": null
+  },
+  {
+    "id": "wands-07",
+    "name": "Seven of Wands",
+    "arcana": "minor",
+    "suit": "Wands",
+    "number": 7,
+    "upright": "Reflection, assessment, perseverance, in the realm of energy, ambition and creative drive",
+    "reversed": "Doubt, scattered effort, in the realm of energy, ambition and creative drive",
+    "image": null
+  },
+  {
+    "id": "wands-08",
+    "name": "Eight of Wands",
+    "arcana": "minor",
+    "suit": "Wands",
+    "number": 8,
+    "upright": "Movement, mastery, change of course, in the realm of energy, ambition and creative drive",
+    "reversed": "Stalling, burnout, in the realm of energy, ambition and creative drive",
+    "image": null
+  },
+  {
+    "id": "wands-09",
+    "name": "Nine of Wands",
+    "arcana": "minor",
+    "suit": "Wands",
+    "number": 9,
+    "upright": "Near completion, resilience, solitude, in the realm of energy, ambition and creative drive",
+    "reversed": "Anxiety, exhaustion, fear of the end, in the realm of energy, ambition and creative drive",
+    "image": null
+  },
+  {
+    "id": "wands-10",
+    "name": "Ten of Wands",
+    "arcana": "minor",
+    "suit": "Wands",
+    "number": 10,
+    "upright": "Culmination, fulfillment, a cycle closing, in the realm of energy, ambition and creative drive",
+    "reversed": "Overload, an ending resisted, in the realm of energy, ambition and creative drive",
+    "image": null
+  },
+  {
+    "id": "wands-11",
+    "name": "Page of Wands",
+    "arcana": "minor",
+    "suit": "Wands",
+    "number": 11,
+    "upright": "Curiosity, a message, a beginner's mind, in the realm of energy, ambition and creative drive",
+    "reversed": "Immaturity, hesitation to learn, in the realm of energy, ambition and creative drive",
+    "image": null
+  },
+  {
+    "id": "wands-12",
+    "name": "Knight of Wands",
+    "arcana": "minor",
+    "suit": "Wands",
+    "number": 12,
+    "upright": "Pursuit, action, a single-minded quest, in the realm of energy, ambition and creative drive",
+    "reversed": "Haste, restlessness, going nowhere, in the realm of energy, ambition and creative drive",
+    "image": null
+  },
+  {
+    "id": "wands-13",
+    "name": "Queen of Wands",
+    "arcana": "minor",
+    "suit": "Wands",
+    "number": 13,
+    "upright": "Mastery felt inwardly, care, intuition, in the realm of energy, ambition and creative drive",
+    "reversed": "Insecurity, withdrawing, imbalance, in the realm of energy, ambition and creative drive",
+    "image": null
+  },
+  {
+    "id": "wands-14",
+    "name": "King of Wands",
+    "arcana": "minor",
+    "suit": "Wands",
+    "number": 14,
+    "upright": "Mastery shown outwardly, leadership, control, in the realm of energy, ambition and creative drive",
+    "reversed": "Misuse of power, rigidity, detachment, in the realm of energy, ambition and creative drive",
+    "image": null
+  },
+  {
+    "id": "cups-01",
+    "name": "Ace of Cups",
+    "arcana": "minor",
+    "suit": "Cups",
+    "number": 1,
+    "upright": "A new beginning, in the realm of emotions, relationships and intuition",
+    "reversed": "A missed or blocked start, in the realm of emotions, relationships and intuition",
+    "image": null
+  },
+  {
+    "id": "cups-02",
+    "name": "Two of Cups",
+    "arcana": "minor",
+    "suit": "Cups",
+    "number": 2,
+    "upright": "Balance, choices, partnership, in the realm of emotions, relationships and intuition",
+    "reversed": "Imbalance, indecision, in the realm of emotions, relationships and intuition",
+    "image": null
+  },
+  {
+    "id": "cups-03",
+    "name": "Three of Cups",
+    "arcana": "minor",
+    "suit": "Cups",
+    "number": 3,
+    "upright": "Growth, collaboration, early results, in the realm of emotions, relationships and intuition",
+    "reversed": "Friction, delays, working alone, in the realm of emotions, relationships and intuition",
+    "image": null
+  },
+  {
+    "id": "cups-04",
+    "name": "Four of Cups",
+    "arcana": "minor",
+    "suit": "Cups",
+    "number": 4,
+    "upright": "Stability, rest, consolidation, in the realm of emotions, relationships and intuition",
+    "reversed": "Stagnation, restlessness, in the realm of emotions, relationships and intuition",
+    "image": null
+  },
+  {
+    "id": "cups-05",
+    "name": "Five of Cups",
+    "arcana": "minor",
+    "suit": "Cups",
+    "number": 5,
+    "upright": "Conflict, loss, challenge, in the realm of emotions, relationships and intuition",
+    "reversed": "Recovery, easing tension, in the realm of emotions, relationships and intuition",
+    "image": null
+  },
+  {
+    "id": "cups-06",
+    "name": "Six of Cups",
+    "arcana": "minor",
+    "suit": "Cups",
+    "number": 6,
+    "upright": "Harmony, progress, giving and receiving, in the realm of emotions, relationships and intuition",
+    "reversed": "Unfinished business, lopsided exchange, in the realm of emotions, relationships and intuition",
+    "image": null
+  },
+  {
+    "id": "cups-07",
+    "name": "Seven of Cups",
+    "arcana": "minor",
+    "suit": "Cups",
+    "number": 7,
+    "upright": "Reflection, assessment, perseverance, in the realm of emotions, relationships and intuition",
+    "reversed": "Doubt, scattered effort, in the realm of emotions, relationships and intuition",
+    "image": null
+  },
+  {
+    "id": "cups-08",
+    "name": "Eight of Cups",
+    "arcana": "minor",
+    "suit": "Cups",
+    "number": 8,
+    "upright": "Movement, mastery, change of course, in the realm of emotions, relationships and intuition",
+    "reversed": "Stalling, burnout, in the realm of emotions, relationships and intuition",
+    "image": null
+  },
+  {
+    "id": "cups-09",
+    "name": "Nine of Cups",
+    "arcana": "minor",
+    "suit": "Cups",
+    "number": 9,
+    "upright": "Near completion, resilience, solitude, in the realm of emotions, relationships and intuition",
+    "reversed": "Anxiety, exhaustion, fear of the end, in the realm of emotions, relationships and intuition",
+    "image": null
+  },
+  {
+    "id": "cups-10",
+    "name": "Ten of Cups",
+    "arcana": "minor",
+    "suit": "Cups",
+    "number": 10,
+    "upright": "Culmination, fulfillment, a cycle closing, in the realm of emotions, relationships and intuition",
+    "reversed": "Overload, an ending resisted, in the realm of emotions, relationships and intuition",
+    "image": null
+  },
+  {
+    "id": "cups-11",
+    "name": "Page of Cups",
+    "arcana": "minor",
+    "suit": "Cups",
+    "number": 11,
+    "upright": "Curiosity, a message, a beginner's mind, in the realm of emotions, relationships and intuition",
+    "reversed": "Immaturity, hesitation to learn, in the realm of emotions, relationships and intuition",
+    "image": null
+  },
+  {
+    "id": "cups-12",
+    "name": "Knight of Cups",
+    "arcana": "minor",
+    "suit": "Cups",
+    "number": 12,
+    "upright": "Pursuit, action, a single-minded quest, in the realm of emotions, relationships and intuition",
+    "reversed": "Haste, restlessness, going nowhere, in the realm of emotions, relationships and intuition",
+    "image": null
+  },
+  {
+    "id": "cups-13",
+    "name": "Queen of Cups",
+    "arcana": "minor",
+    "suit": "Cups",
+    "number": 13,
+    "upright": "Mastery felt inwardly, care, intuition, in the realm of emotions, relationships and intuition",
+    "reversed": "Insecurity, withdrawing, imbalance, in the realm of emotions, relationships and intuition",
+    "image": null
+  },
+  {
+    "id": "cups-14",
+    "name": "King of Cups",
+    "arcana": "minor",
+    "suit": "Cups",
+    "number": 14,
+    "upright": "Mastery shown outwardly, leadership, control, in the realm of emotions, relationships and intuition",
+    "reversed": "Misuse of power, rigidity, detachment, in the realm of emotions, relationships and intuition",
+    "image": null
+  },
+  {
+    "id": "swords-01",
+    "name": "Ace of Swords",
+    "arcana": "minor",
+    "suit": "Swords",
+    "number": 1,
+    "upright": "A new beginning, in the realm of thoughts, conflict and communication",
+    "reversed": "A missed or blocked start, in the realm of thoughts, conflict and communication",
+    "image": null
+  },
+  {
+    "id": "swords-02",
+    "name": "Two of Swords",
+    "arcana": "minor",
+    "suit": "Swords",
+    "number": 2,
+    "upright": "Balance, choices, partnership, in the realm of thoughts, conflict and communication",
+    "reversed": "Imbalance, indecision, in the realm of thoughts, conflict and communication",
+    "image": null
+  },
+  {
+    "id": "swords-03",
+    "name": "Three of Swords",
+    "arcana": "minor",
+    "suit": "Swords",
+    "number": 3,
+    "upright": "Growth, collaboration, early results, in the realm of thoughts, conflict and communication",
+    "reversed": "Friction, delays, working alone, in the realm of thoughts, conflict and communication",
+    "image": null
+  },
+  {
+    "id": "swords-04",
+    "name": "Four of Swords",
+    "arcana": "minor",
+    "suit": "Swords",
+    "number": 4,
+    "upright": "Stability, rest, consolidation, in the realm of thoughts, conflict and communication",
+    "reversed": "Stagnation, restlessness, in the realm of thoughts, conflict and communication",
+    "image": null
+  },
+  {
+    "id": "swords-05",
+    "name": "Five of Swords",
+    "arcana": "minor",
+    "suit": "Swords",
+    "number": 5,
+    "upright": "Conflict, loss, challenge, in the realm of thoughts, conflict and communication",
+    "reversed": "Recovery, easing tension, in the realm of thoughts, conflict and communication",
+    "image": null
+  },
+  {
+    "id": "swords-06",
+    "name": "Six of Swords",
+    "arcana": "minor",
+    "suit": "Swords",
+    "number": 6,
+    "upright": "Harmony, progress, giving and receiving, in the realm of thoughts, conflict and communication",
+    "reversed": "Unfinished business, lopsided exchange, in the realm of thoughts, conflict and communication",
+    "image": null
+  },
+  {
+    "id": "swords-07",
+    "name": "Seven of Swords",
+    "arcana": "minor",
+    "suit": "Swords",
+    "number": 7,
+    "upright": "Reflection, assessment, perseverance, in the realm of thoughts, conflict and communication",
+    "reversed": "Doubt, scattered effort, in the realm of thoughts, conflict and communication",
+    "image": null
+  },
+  {
+    "id": "swords-08",
+    "name": "Eight of Swords",
+    "arcana": "minor",
+    "suit": "Swords",
+    "number": 8,
+    "upright": "Movement, mastery, change of course, in the realm of thoughts, conflict and communication",
+    "reversed": "Stalling, burnout, in the realm of thoughts, conflict and communication",
+    "image": null
+  },
+  {
+    "id": "swords-09",
+    "name": "Nine of Swords",
+    "arcana": "minor",
+    "suit": "Swords",
+    "number": 9,
+    "upright": "Near completion, resilience, solitude, in the realm of thoughts, conflict and communication",
+    "reversed": "Anxiety, exhaustion, fear of the end, in the realm of thoughts, conflict and communication",
+    "image": null
+  },
+  {
+    "id": "swords-10",
+    "name": "Ten of Swords",
+    "arcana": "minor",
+    "suit": "Swords",
+    "number": 10,
+    "upright": "Culmination, fulfillment, a cycle closing, in the realm of thoughts, conflict and communication",
+    "reversed": "Overload, an ending resisted, in the realm of thoughts, conflict and communication",
+    "image": null
+  },
+  {
+    "id": "swords-11",
+    "name": "Page of Swords",
+    "arcana": "minor",
+    "suit": "Swords",
+    "number": 11,
+    "upright": "Curiosity, a message, a beginner's mind, in the realm of thoughts, conflict and communication",
+    "reversed": "Immaturity, hesitation to learn, in the realm of thoughts, conflict and communication",
+    "image": null
+  },
+  {
+    "id": "swords-12",
+    "name": "Knight of Swords",
+    "arcana": "minor",
+    "suit": "Swords",
+    "number": 12,
+    "upright": "Pursuit, action, a single-minded quest, in the realm of thoughts, conflict and communication",
+    "reversed": "Haste, restlessness, going nowhere, in the realm of thoughts, conflict and communication",
+    "image": null
+  },
+  {
+    "id": "swords-13",
+    "name": "Queen of Swords",
+    "arcana": "minor",
+    "suit": "Swords",
+    "number": 13,
+    "upright": "Mastery felt inwardly, care, intuition, in the realm of thoughts, conflict and communication",
+    "reversed": "Insecurity, withdrawing, imbalance, in the realm of thoughts, conflict and communication",
+    "image": null
+  },
+  {
+    "id": "swords-14",
+    "name": "King of Swords",
+    "arcana": "minor",
+    "suit": "Swords",
+    "number": 14,
+    "upright": "Mastery shown outwardly, leadership, control, in the realm of thoughts, conflict and communication",
+    "reversed": "Misuse of power, rigidity, detachment, in the realm of thoughts, conflict and communication",
+    "image": null
+  },
+  {
+    "id": "pentacles-01",
+    "name": "Ace of Pentacles",
+    "arcana": "minor",
+    "suit": "Pentacles",
+    "number": 1,
+    "upright": "A new beginning, in the realm of work, money and the material world",
+    "reversed": "A missed or blocked start, in the realm of work, money and the material world",
+    "image": null
+  },
+  {
+    "id": "pentacles-02",
+    "name": "Two of Pentacles",
+    "arcana": "minor",
+    "suit": "Pentacles",
+    "number": 2,
+    "upright": "Balance, choices, partnership, in the realm of work, money and the material world",
+    "reversed": "Imbalance, indecision, in the realm of work, money and the material world",
+    "image": null
+  },
+  {
+    "id": "pentacles-03",
+    "name": "Three of Pentacles",
+    "arcana": "minor",
+    "suit": "Pentacles",
+    "number": 3,
+    "upright": "Growth, collaboration, early results, in the realm of work, money and the material world",
+    "reversed": "Friction, delays, working alone, in the realm of work, money and the material world",
+    "image": null
+  },
+  {
+    "id": "pentacles-04",
+    "name": "Four of Pentacles",
+    "arcana": "minor",
+    "suit": "Pentacles",
+    "number": 4,
+    "upright": "Stability, rest, consolidation, in the realm of work, money and the material world",
+    "reversed": "Stagnation, restlessness, in the realm of work, money and the material world",
+    "image": null
+  },
+  {
+    "id": "pentacles-05",
+    "name": "Five of Pentacles",
+    "arcana": "minor",
+    "suit": "Pentacles",
+    "number": 5,
+    "upright": "Conflict, loss, challenge, in the realm of work, money and the material world",
+    "reversed": "Recovery, easing tension, in the realm of work, money and the material world",
+    "image": null
+  },
+  {
+    "id": "pentacles-06",
+    "name": "Six of Pentacles",
+    "arcana": "minor",
+    "suit": "Pentacles",
+    "number": 6,
+    "upright": "Harmony, progress, giving and receiving, in the realm of work, money and the material world",
+    "reversed": "Unfinished business, lopsided exchange, in the realm of work, money and the material world",
+    "image": null
+  },
+  {
+    "id": "pentacles-07",
+    "name": "Seven of Pentacles",
+    "arcana": "minor",
+    "suit": "Pentacles",
+    "number": 7,
+    "upright": "Reflection, assessment, perseverance, in the realm of work, money and the material world",
+    "reversed": "Doubt, scattered effort, in the realm of work, money and the material world",
+    "image": null
+  },
+  {
+    "id": "pentacles-08",
+    "name": "Eight of Pentacles",
+    "arcana": "minor",
+    "suit": "Pentacles",
+    "number": 8,
+    "upright": "Movement, mastery, change of course, in the realm of work, money and the material world",
+    "reversed": "Stalling, burnout, in the realm of work, money and the material world",
+    "image": null
+  },
+  {
+    "id": "pentacles-09",
+    "name": "Nine of Pentacles",
+    "arcana": "minor",
+    "suit": "Pentacles",
+    "number": 9,
+    "upright": "Near completion, resilience, solitude, in the realm of work, money and the material world",
+    "reversed": "Anxiety, exhaustion, fear of the end, in the realm of work, money and the material world",
+    "image": null
+  },
+  {
+    "id": "pentacles-10",
+    "name": "Ten of Pentacles",
+    "arcana": "minor",
+    "suit": "Pentacles",
+    "number": 10,
+    "upright": "Culmination, fulfillment, a cycle closing, in the realm of work, money and the material world",
+    "reversed": "Overload, an ending resisted, in the realm of work, money and the material world",
+    "image": null
+  },
+  {
+    "id": "pentacles-11",
+    "name": "Page of Pentacles",
+    "arcana": "minor",
+    "suit": "Pentacles",
+    "number": 11,
+    "upright": "Curiosity, a message, a beginner's mind, in the realm of work, money and the material world",
+    "reversed": "Immaturity, hesitation to learn, in the realm of work, money and the material world",
+    "image": null
+  },
+  {
+    "id": "pentacles-12",
+    "name": "Knight of Pentacles",
+    "arcana": "minor",
+    "suit": "Pentacles",
+    "number": 12,
+    "upright": "Pursuit, action, a single-minded quest, in the realm of work, money and the material world",
+    "reversed": "Haste, restlessness, going nowhere, in the realm of work, money and the material world",
+    "image": null
+  },
+  {
+    "id": "pentacles-13",
+    "name": "Queen of Pentacles",
+    "arcana": "minor",
+    "suit": "Pentacles",
+    "number": 13,
+    "upright": "Mastery felt inwardly, care, intuition, in the realm of work, money and the material world",
+    "reversed": "Insecurity, withdrawing, imbalance, in the realm of work, money and the material world",
+    "image": null
+  },
+  {
+    "id": "pentacles-14",
+    "name": "King of Pentacles",
+    "arcana": "minor",
+    "suit": "Pentacles",
+    "number": 14,
+    "upright": "Mastery shown outwardly, leadership, control, in the realm of work, money and the material world",
+    "reversed": "Misuse of power, rigidity, detachment, in the realm of work, money and the material world",
+    "image": null
+  }
+]

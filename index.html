@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarot Reader</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Tarot Reader</h1>
+  <p class="lede">Pick a spread, hold a question in mind, and draw.</p>
+</header>
+
+<main>
+  <div class="controls">
+    <label>Spread
+      <select id="spread"></select>
+    </label>
+    <button id="draw" type="button">Shuffle and draw</button>
+    <button id="reveal" type="button" hidden>Reveal all</button>
+  </div>
+
+  <p id="status" role="status">Choose a spread, then draw your cards.</p>
+  <section id="table" class="table" aria-live="polite"></section>
+</main>
+
+<footer>For reflection and entertainment.</footer>
+<script src="app.js"></script>
+</body>
+</html>
