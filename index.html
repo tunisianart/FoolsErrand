@@ -13,19 +13,18 @@
 <body>
 <header>
   <h1>Tarot Reader</h1>
-  <p class="lede">Pick a spread, hold a question in mind, and draw.</p>
+  <div class="epigraph">
+    <p id="epigraph-line">What threads bind your fate to others'?</p>
+  </div>
 </header>
 
 <main>
+  <p id="status" role="status">Choose a spread, then draw your cards.</p>
   <div class="controls">
-    <label>Spread
-      <select id="spread"></select>
-    </label>
+    <select id="spread" aria-label="Spread"></select>
     <button id="draw" type="button">Shuffle and draw</button>
     <button id="reveal" type="button" hidden>Reveal all</button>
   </div>
-
-  <p id="status" role="status">Choose a spread, then draw your cards.</p>
   <section id="table" class="table" aria-live="polite"></section>
 </main>
 
